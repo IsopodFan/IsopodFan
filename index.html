@@ -82,7 +82,7 @@
                 <div class="d-flex justify-content-center">
                     <div class="text-center">
                         <!-- TODO: CHANGE THIS. Main title (text-uppercase makes it ALL CAPS). -->
-                        <h1 class="mx-auto my-0 text-uppercase">commit test</h1>
+                        <h1 class="mx-auto my-0 text-uppercase">Wow such template</h1>
                         <!-- TODO: CHANGE THIS. Subtitle under the main title. -->
                         <h2 class="text-white-50 mx-auto mt-2 mb-5">A free, responsive, one page Bootstrap theme created by Start Bootstrap.</h2>
                         <!-- Button. href="#about" scrolls down to the About section. -->
@@ -119,49 +119,77 @@
         </section>
 
         <!-- ========================= PROJECTS =========================
-             YOUR 3 IMAGES WITH TEXT BENEATH GO HERE.
+             YOUR 3 IMAGES WITH TEXT. Each item is its own full-width
+             section, so each one can have its own background color.
 
-             How the layout works (Bootstrap grid):
-               - A "row" is divided into 12 equal units.
-               - col-md-4 means each item takes 4 units (4 + 4 + 4 = 12),
-                 so you get 3 equal columns on medium screens and larger.
-               - On phones the columns automatically stack on top of each other.
+             Pattern:   Item 1 = LIGHT background, image on the RIGHT
+                        Item 2 = DARK background,  image on the LEFT
+                        Item 3 = LIGHT background, image on the RIGHT
 
-             To add a 4th item, copy one "col-md-4" block. It will wrap
-             onto a new row. Use col-md-3 on every item for 4 across.
+             How it works (Bootstrap grid):
+               - Inside each section, a "row" holds two columns of
+                 col-lg-6 (6 + 6 = 12 units), so image and text sit side
+                 by side on large screens.
+               - The HTML always lists the image first, then the text.
+                 order-lg-last on the image column pushes it to the RIGHT
+                 on large screens. Without it, the image stays on the LEFT.
+               - On phones the columns stack with the image on top,
+                 no matter which side it is on for desktop.
+               - py-5 = vertical padding. align-items-center vertically
+                 centers the text next to the image.
              ================================================================ -->
-        <section class="projects-section bg-light" id="projects">
+
+        <!-- ---------- ITEM 1: light background, image on the RIGHT ---------- -->
+        <!-- id="projects" is what the navbar "Projects" link jumps to. -->
+        <section class="bg-light py-5" id="projects">
             <div class="container px-4 px-lg-5">
-                <!-- gx-4 gx-lg-5 = horizontal gap between the columns. -->
-                <div class="row gx-4 gx-lg-5">
-
-                    <!-- ---------- ITEM 1 ---------- -->
-                    <!-- text-center centers the text; mb-4 adds space below on mobile. -->
-                    <div class="col-md-4 text-center mb-4">
+                <div class="row gx-4 gx-lg-5 align-items-center">
+                    <!-- Image column. order-lg-last = moves it to the right on desktop. -->
+                    <div class="col-lg-6 order-lg-last mb-4 mb-lg-0">
                         <!-- TODO: Change src to your image path and alt to a short description.
-                             The style makes all images the same height and crops them neatly.
-                             Delete the style attribute if you want images at their natural size. -->
-                        <img class="img-fluid mb-3" src="assets/img/photo1.jpg" alt="Describe photo 1" style="height: 250px; width: 100%; object-fit: cover;" />
-                        <!-- TODO: Title beneath the image. -->
+                             The style gives every image the same height and crops neatly.
+                             Delete the style attribute to show images at natural size. -->
+                        <img class="img-fluid" src="assets/img/GIS-FINAL-World_map.png" alt="Describe photo 1" style="height: 320px; width: 100%; object-fit: cover;" />
+                    </div>
+                    <!-- Text column. text-center on phones, left-aligned on desktop. -->
+                    <div class="col-lg-6 text-center text-lg-start px-lg-5">
+                        <!-- TODO: Title. -->
                         <h4>Your Title 1</h4>
-                        <!-- TODO: Description beneath the title. Add more <p> tags for more text. -->
-                        <p class="text-black-50">Your text for the first image goes here.</p>
+                        <!-- TODO: Description. Light background, so text-black-50 (dark gray). -->
+                        <p class="text-black-50 mb-0">Your text for the first image goes here.</p>
                     </div>
+                </div>
+            </div>
+        </section>
 
-                    <!-- ---------- ITEM 2 ---------- -->
-                    <div class="col-md-4 text-center mb-4">
-                        <img class="img-fluid mb-3" src="assets/img/photo2.jpg" alt="Describe photo 2" style="height: 250px; width: 100%; object-fit: cover;" />
-                        <h4>Your Title 2</h4>
-                        <p class="text-black-50">Your text for the second image goes here.</p>
+        <!-- ---------- ITEM 2: dark background, image on the LEFT ---------- -->
+        <section class="bg-black py-5">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 align-items-center">
+                    <!-- Image column. No order class, so it stays on the left. -->
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <img class="img-fluid" src="assets/img/GIS-FINAL-Philly_map.png" alt="Describe photo 2" style="height: 320px; width: 100%; object-fit: cover;" />
                     </div>
+                    <!-- Text column. Dark background, so text-white / text-white-50. -->
+                    <div class="col-lg-6 text-center text-lg-start px-lg-5">
+                        <h4 class="text-white">Your Title 2</h4>
+                        <p class="text-white-50 mb-0">Your text for the second image goes here.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                    <!-- ---------- ITEM 3 ---------- -->
-                    <div class="col-md-4 text-center mb-4">
-                        <img class="img-fluid mb-3" src="assets/img/photo3.jpg" alt="Describe photo 3" style="height: 250px; width: 100%; object-fit: cover;" />
+        <!-- ---------- ITEM 3: light background, image on the RIGHT ---------- -->
+        <section class="bg-light py-5">
+            <div class="container px-4 px-lg-5">
+                <div class="row gx-4 gx-lg-5 align-items-center">
+                    <div class="col-lg-6 order-lg-last mb-4 mb-lg-0">
+                        <img class="img-fluid" src="assets/img/GIS-FINAL-Flint_map.png" alt="Describe photo 3" style="height: 320px; width: 100%; object-fit: cover;" />
+                    </div>
+                    <div class="col-lg-6 text-center text-lg-start px-lg-5">
                         <h4>Your Title 3</h4>
-                        <p class="text-black-50">Your text for the third image goes here.</p>
+                        <p class="text-black-50 mb-0">Your text for the third image goes here.</p>
                     </div>
-
                 </div>
             </div>
         </section>
