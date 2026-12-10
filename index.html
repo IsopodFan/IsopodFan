@@ -1,56 +1,109 @@
 <!DOCTYPE html>
+<!-- Tells the browser this is an HTML5 document. Always the first line. -->
 <html lang="en">
+    <!-- lang="en" tells browsers and screen readers the page is in English. -->
+
+    <!-- ============================================================
+         HEAD: setup information. Nothing in here shows on the page
+         itself (except the title, which shows on the browser tab).
+         ============================================================ -->
     <head>
+        <!-- Lets the page display special characters correctly. -->
         <meta charset="utf-8" />
+        <!-- Makes the page scale properly on phones. Do not remove. -->
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <!-- Optional: a short description of your site (used by search engines). -->
         <meta name="description" content="" />
+        <!-- Optional: put your name in the quotes. -->
         <meta name="author" content="" />
+
+        <!-- TODO: CHANGE THIS. The text shown on the browser tab. -->
         <title>Grayscale - Start Bootstrap Theme</title>
+
+        <!-- The small icon on the browser tab. File must exist at assets/favicon.ico. -->
         <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
+
+        <!-- Font Awesome: loads the little icons (menu bars, envelope, phone, etc.). -->
         <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
+
+        <!-- Google Fonts: loads the Varela Round and Nunito fonts used by the theme. -->
         <link href="https://fonts.googleapis.com/css?family=Varela+Round" rel="stylesheet" />
         <link href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
+
+        <!-- The theme stylesheet. It includes Bootstrap and controls the colors,
+             spacing, and the masthead background image. This file MUST be in
+             your repo at css/styles.css or the page will look broken. -->
         <link href="css/styles.css" rel="stylesheet" />
     </head>
+
+    <!-- ============================================================
+         BODY: everything visible on the page.
+         id="page-top" is the target for the "Start Bootstrap" link
+         in the navbar (it scrolls back to the top).
+         ============================================================ -->
     <body id="page-top">
-        <!-- Navigation-->
+
+        <!-- ========================= NAVIGATION =========================
+             The bar fixed to the top of the page.
+             Bootstrap classes: navbar-expand-lg = full menu on large
+             screens, collapses into a "Menu" button on small screens.
+             fixed-top = stays at the top while scrolling.
+             ================================================================ -->
         <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
             <div class="container px-4 px-lg-5">
+                <!-- TODO: CHANGE THIS. The name/logo text on the left. Clicking scrolls to top. -->
                 <a class="navbar-brand" href="#page-top">Start Bootstrap</a>
+
+                <!-- The hamburger "Menu" button that only appears on phones. -->
                 <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
                     Menu
                     <i class="fas fa-bars"></i>
                 </button>
+
+                <!-- The menu links. Each href="#something" scrolls to the section
+                     further down the page that has id="something".
+                     To add a link, copy one <li> line and change the href + text. -->
                 <div class="collapse navbar-collapse" id="navbarResponsive">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                         <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#signup">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
-        <!-- Masthead-->
+
+        <!-- ========================= MASTHEAD =========================
+             The big "hero" area at the top. The background image is set in
+             css/styles.css (look for ".masthead" and "bg-masthead.jpg").
+             ============================================================== -->
         <header class="masthead">
             <div class="container px-4 px-lg-5 d-flex h-100 align-items-center justify-content-center">
                 <div class="d-flex justify-content-center">
                     <div class="text-center">
+                        <!-- TODO: CHANGE THIS. Main title (text-uppercase makes it ALL CAPS). -->
                         <h1 class="mx-auto my-0 text-uppercase">Wow such template</h1>
+                        <!-- TODO: CHANGE THIS. Subtitle under the main title. -->
                         <h2 class="text-white-50 mx-auto mt-2 mb-5">A free, responsive, one page Bootstrap theme created by Start Bootstrap.</h2>
+                        <!-- Button. href="#about" scrolls down to the About section. -->
                         <a class="btn btn-primary" href="#about">Get Started</a>
                     </div>
                 </div>
             </div>
         </header>
-        <!-- About-->
+
+        <!-- ========================= ABOUT =========================
+             A centered intro paragraph with an image below it.
+             id="about" is what the navbar "About" link jumps to.
+             ============================================================ -->
         <section class="about-section text-center" id="about">
             <div class="container px-4 px-lg-5">
                 <div class="row gx-4 gx-lg-5 justify-content-center">
+                    <!-- col-lg-8 = text takes up 8 of 12 columns on large screens. -->
                     <div class="col-lg-8">
+                        <!-- TODO: CHANGE THIS. Heading for the About section. -->
                         <h2 class="text-white mb-4">Built with Bootstrap 5</h2>
+                        <!-- TODO: CHANGE THIS. Replace with your own paragraph. -->
                         <p class="text-white-50">
                             Grayscale is a free Bootstrap theme created by Start Bootstrap. It can be yours right now, simply download the template on
                             <a href="https://startbootstrap.com/theme/grayscale/">the preview page.</a>
@@ -58,131 +111,117 @@
                         </p>
                     </div>
                 </div>
+                <!-- An image. src = the file path. alt = description for screen readers.
+                     img-fluid makes it shrink to fit smaller screens.
+                     Replace the src with your own image, or delete this line. -->
                 <img class="img-fluid" src="assets/img/ipad.png" alt="..." />
             </div>
         </section>
-        <!-- Projects-->
+
+        <!-- ========================= PROJECTS =========================
+             YOUR 3 IMAGES WITH TEXT BENEATH GO HERE.
+
+             How the layout works (Bootstrap grid):
+               - A "row" is divided into 12 equal units.
+               - col-md-4 means each item takes 4 units (4 + 4 + 4 = 12),
+                 so you get 3 equal columns on medium screens and larger.
+               - On phones the columns automatically stack on top of each other.
+
+             To add a 4th item, copy one "col-md-4" block. It will wrap
+             onto a new row. Use col-md-3 on every item for 4 across.
+             ================================================================ -->
         <section class="projects-section bg-light" id="projects">
             <div class="container px-4 px-lg-5">
-                <!-- Featured Project Row-->
-                <div class="row gx-0 mb-4 mb-lg-5 align-items-center">
-                    <div class="col-xl-8 col-lg-7"><img class="img-fluid mb-3 mb-lg-0" src="assets/img/bg-masthead.jpg" alt="..." /></div>
-                    <div class="col-xl-4 col-lg-5">
-                        <div class="featured-text text-center text-lg-left">
-                            <h4>Shoreline</h4>
-                            <p class="text-black-50 mb-0">Grayscale is open source and MIT licensed. This means you can use it for any project - even commercial projects! Download it, customize it, and publish your website!</p>
-                        </div>
+                <!-- gx-4 gx-lg-5 = horizontal gap between the columns. -->
+                <div class="row gx-4 gx-lg-5">
+
+                    <!-- ---------- ITEM 1 ---------- -->
+                    <!-- text-center centers the text; mb-4 adds space below on mobile. -->
+                    <div class="col-md-4 text-center mb-4">
+                        <!-- TODO: Change src to your image path and alt to a short description.
+                             The style makes all images the same height and crops them neatly.
+                             Delete the style attribute if you want images at their natural size. -->
+                        <img class="img-fluid mb-3" src="assets/img/photo1.jpg" alt="Describe photo 1" style="height: 250px; width: 100%; object-fit: cover;" />
+                        <!-- TODO: Title beneath the image. -->
+                        <h4>Your Title 1</h4>
+                        <!-- TODO: Description beneath the title. Add more <p> tags for more text. -->
+                        <p class="text-black-50">Your text for the first image goes here.</p>
                     </div>
-                </div>
-                <!-- Project One Row-->
-                <div class="row gx-0 mb-5 mb-lg-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/demo-image-01.jpg" alt="..." /></div>
-                    <div class="col-lg-6">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-left">
-                                    <h4 class="text-white">Misty</h4>
-                                    <p class="mb-0 text-white-50">An example of where you can put an image of a project, or anything else, along with a description.</p>
-                                </div>
-                            </div>
-                        </div>
+
+                    <!-- ---------- ITEM 2 ---------- -->
+                    <div class="col-md-4 text-center mb-4">
+                        <img class="img-fluid mb-3" src="assets/img/photo2.jpg" alt="Describe photo 2" style="height: 250px; width: 100%; object-fit: cover;" />
+                        <h4>Your Title 2</h4>
+                        <p class="text-black-50">Your text for the second image goes here.</p>
                     </div>
-                </div>
-                <!-- Project Two Row-->
-                <div class="row gx-0 justify-content-center">
-                    <div class="col-lg-6"><img class="img-fluid" src="assets/img/demo-image-02.jpg" alt="..." /></div>
-                    <div class="col-lg-6 order-lg-first">
-                        <div class="bg-black text-center h-100 project">
-                            <div class="d-flex h-100">
-                                <div class="project-text w-100 my-auto text-center text-lg-right">
-                                    <h4 class="text-white">Mountains</h4>
-                                    <p class="mb-0 text-white-50">Another example of a project with its respective description. These sections work well responsively as well!</p>
-                                </div>
-                            </div>
-                        </div>
+
+                    <!-- ---------- ITEM 3 ---------- -->
+                    <div class="col-md-4 text-center mb-4">
+                        <img class="img-fluid mb-3" src="assets/img/photo3.jpg" alt="Describe photo 3" style="height: 250px; width: 100%; object-fit: cover;" />
+                        <h4>Your Title 3</h4>
+                        <p class="text-black-50">Your text for the third image goes here.</p>
                     </div>
+
                 </div>
             </div>
         </section>
-        <!-- Signup-->
-        <section class="signup-section" id="signup">
+
+        <!-- NOTE: The template's email "Signup" section was removed. Its form
+             only works with a paid third-party service (SB Forms), so it
+             would not do anything on your GitHub Pages site. -->
+
+        <!-- ========================= CONTACT =========================
+             Three cards (address, email, phone) plus social icons.
+             id="contact" is what the navbar "Contact" link jumps to.
+             Delete this whole section if you do not need it.
+             ============================================================== -->
+        <section class="contact-section bg-black" id="contact">
             <div class="container px-4 px-lg-5">
                 <div class="row gx-4 gx-lg-5">
-                    <div class="col-md-10 col-lg-8 mx-auto text-center">
-                        <i class="far fa-paper-plane fa-2x mb-2 text-white"></i>
-                        <h2 class="text-white mb-5">Subscribe to receive updates!</h2>
-                        <!-- * * * * * * * * * * * * * * *-->
-                        <!-- * * SB Forms Contact Form * *-->
-                        <!-- * * * * * * * * * * * * * * *-->
-                        <!-- This form is pre-integrated with SB Forms.-->
-                        <!-- To make this form functional, sign up at-->
-                        <!-- https://startbootstrap.com/solution/contact-forms-->
-                        <!-- to get an API token!-->
-                        <form class="form-signup" id="contactForm" data-sb-form-api-token="API_TOKEN">
-                            <!-- Email address input-->
-                            <div class="row input-group-newsletter">
-                                <div class="col"><input class="form-control" id="emailAddress" type="email" placeholder="Enter email address..." aria-label="Enter email address..." data-sb-validations="required,email" /></div>
-                                <div class="col-auto"><button class="btn btn-primary disabled" id="submitButton" type="submit">Notify Me!</button></div>
-                            </div>
-                            <div class="invalid-feedback mt-2" data-sb-feedback="emailAddress:required">An email is required.</div>
-                            <div class="invalid-feedback mt-2" data-sb-feedback="emailAddress:email">Email is not valid.</div>
-                            <!-- Submit success message-->
-                            <!---->
-                            <!-- This is what your users will see when the form-->
-                            <!-- has successfully submitted-->
-                            <div class="d-none" id="submitSuccessMessage">
-                                <div class="text-center mb-3 mt-2 text-white">
-                                    <div class="fw-bolder">Form submission successful!</div>
-                                    To activate this form, sign up at
-                                    <br />
-                                    <a href="https://startbootstrap.com/solution/contact-forms">https://startbootstrap.com/solution/contact-forms</a>
-                                </div>
-                            </div>
-                            <!-- Submit error message-->
-                            <!---->
-                            <!-- This is what your users will see when there is-->
-                            <!-- an error submitting the form-->
-                            <div class="d-none" id="submitErrorMessage"><div class="text-center text-danger mb-3 mt-2">Error sending message!</div></div>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Contact-->
-        <section class="contact-section bg-black">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5">
+
+                    <!-- Card 1: Address. col-md-4 = three cards across, same as above. -->
                     <div class="col-md-4 mb-3 mb-md-0">
                         <div class="card py-4 h-100">
                             <div class="card-body text-center">
+                                <!-- The icon (Font Awesome). Browse icons at fontawesome.com. -->
                                 <i class="fas fa-map-marked-alt text-primary mb-2"></i>
                                 <h4 class="text-uppercase m-0">Address</h4>
                                 <hr class="my-4 mx-auto" />
+                                <!-- TODO: CHANGE THIS. -->
                                 <div class="small text-black-50">4923 Market Street, Orlando FL</div>
                             </div>
                         </div>
                     </div>
+
+                    <!-- Card 2: Email. -->
                     <div class="col-md-4 mb-3 mb-md-0">
                         <div class="card py-4 h-100">
                             <div class="card-body text-center">
                                 <i class="fas fa-envelope text-primary mb-2"></i>
                                 <h4 class="text-uppercase m-0">Email</h4>
                                 <hr class="my-4 mx-auto" />
+                                <!-- TODO: CHANGE THIS. To make it clickable, use
+                                     href="mailto:you@example.com" instead of "#!". -->
                                 <div class="small text-black-50"><a href="#!">hello@yourdomain.com</a></div>
                             </div>
                         </div>
                     </div>
+
+                    <!-- Card 3: Phone. -->
                     <div class="col-md-4 mb-3 mb-md-0">
                         <div class="card py-4 h-100">
                             <div class="card-body text-center">
                                 <i class="fas fa-mobile-alt text-primary mb-2"></i>
                                 <h4 class="text-uppercase m-0">Phone</h4>
                                 <hr class="my-4 mx-auto" />
+                                <!-- TODO: CHANGE THIS. -->
                                 <div class="small text-black-50">+1 (555) 902-8832</div>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <!-- Social media icons. Replace each href="#!" with your real profile URL. -->
                 <div class="social d-flex justify-content-center">
                     <a class="mx-2" href="#!"><i class="fab fa-twitter"></i></a>
                     <a class="mx-2" href="#!"><i class="fab fa-facebook-f"></i></a>
@@ -190,16 +229,22 @@
                 </div>
             </div>
         </section>
-        <!-- Footer-->
+
+        <!-- ========================= FOOTER =========================
+             TODO: CHANGE THIS. Put your name and the year.
+             &copy; is the copyright symbol. -->
         <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">Copyright &copy; Your Website 2023</div></footer>
-        <!-- Bootstrap core JS-->
+
+        <!-- ========================= SCRIPTS =========================
+             JavaScript files load at the bottom so the page appears first. -->
+
+        <!-- Bootstrap JS: makes the mobile "Menu" button open and close. -->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
+
+        <!-- The theme's own JS (shrinking navbar on scroll, smooth scrolling, etc.).
+             Must exist at js/scripts.js in your repo. -->
         <script src="js/scripts.js"></script>
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <!-- * *                               SB Forms JS                               * *-->
-        <!-- * * Activate your form at https://startbootstrap.com/solution/contact-forms * *-->
-        <!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *-->
-        <script src="https://cdn.startbootstrap.com/sb-forms-latest.js"></script>
+
+        <!-- The SB Forms script was removed along with the Signup section. -->
     </body>
 </html>
