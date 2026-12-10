@@ -11203,3 +11203,20 @@ body {
 .footer {
   padding: 5rem 0;
 }
+
+/* Customize the Get Started button */
+.get-started-btn {
+    background-color: #D4A373;
+    border-color: #D4A373;
+    color: #000000;
+    font-family: 'Varela Round', sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Button appearance when hovering over it */
+.get-started-btn:hover {
+    background-color: #B5835A;
+    border-color: #B5835A;
+    color: #ffffff;
+}
