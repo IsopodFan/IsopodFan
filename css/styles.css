@@ -11205,13 +11205,14 @@ body {
 }
 
 .get-started-btn {
-    background-color: #D4A373 !important;
-    border-color: #D4A373 !important;
+    font-family: "Goudy Bookletter 1911", serif;
+    background-color: #ccb88e !important;
+    border-color: #ccb88e !important;
     color: #000000 !important;
 }
 
 .get-started-btn:hover {
-    background-color: #B5835A !important;
-    border-color: #B5835A !important;
-    color: #ffffff !important;
+    background-color: #ead3a6 !important;
+    border-color: #ead3a6 !important;
+    color: #000000 !important;
 }
