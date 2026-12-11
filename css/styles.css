@@ -11220,3 +11220,9 @@ body {
 .email-icon {
     color: #ead3a6;
 }
+
+.contact-heading {
+    font-family: 'Goudy Bookletter 1911', serif;
+    font-size: 28px;
+    font-weight: normal;
+}
