@@ -11226,3 +11226,25 @@ body {
     font-size: 28px;
     font-weight: normal;
 }
+
+.contact-divider {
+    border-color: #D4A373;
+    opacity: 1;
+}
+
+#contact a {
+    color: #D4A373;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #B5835A;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
