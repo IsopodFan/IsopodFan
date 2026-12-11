@@ -56,7 +56,7 @@
         <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
             <div class="container px-4 px-lg-5">
                 <!-- TODO: CHANGE THIS. The name/logo text on the left. Clicking scrolls to top. -->
-                <a class="navbar-brand" href="#page-top">Start Bootstrap</a>
+                <a class="navbar-brand" href="#page-top">Brownfield Portfolio</a>
 
                 <!-- The hamburger "Menu" button that only appears on phones. -->
                 <button class="navbar-toggler navbar-toggler-right" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
@@ -106,7 +106,7 @@
                     <!-- col-lg-8 = text takes up 8 of 12 columns on large screens. -->
                     <div class="col-lg-8">
                         <!-- TODO: CHANGE THIS. Heading for the About section. -->
-                        <h2 class="text-white mb-4">About 5</h2>
+                        <h2 class="text-white mb-4">About this portfolio</h2>
                         <!-- TODO: CHANGE THIS. Replace with your own paragraph. -->
                         <p class="text-white-50">
                             These are my three favorite graphs that I produced over the course of my Fall 2026 semester taking 
@@ -179,8 +179,13 @@
                     </div>
                     <!-- Text column. Dark background, so text-white / text-white-50. -->
                     <div class="col-lg-6 text-center text-lg-start px-lg-5">
-                        <h4 class="text-white">Your Title 2</h4>
-                        <p class="text-white-50 mb-0">Your text for the second image goes here.</p>
+                        <h4 class="text-white">Map 2: Potential Locations for a Health Food Store in Philadelphia</h4>
+                        <p class="text-white-50 mb-0">The primary problem this map was intended to address was what the optimal location for a new 
+                            healthy food store in Philadelphia is based on a series of criteria, including accessibility by public transit, distance 
+                            from other healthy food stores, and relation to the city’s zones for economic empowerment. In creating this map, I learned
+                            how to use basic vector operations to manipulate spatial datasets, including buffer, dissolve, and overlay operations. I also learned a bit 
+                            of site suitability analysis, selecting for areas that met a series of conditions. I found this activity really interesting as it allowed me to explore 
+                            the city I've been living in for four years on a completely different axis, and gave me insight into how the process of urban development takes place. </p>
                     </div>
                 </div>
             </div>
@@ -194,8 +199,14 @@
                         <img class="img-fluid" src="assets/img/GIS-FINAL-Flint_map.png" alt="Describe photo 3" />
                     </div>
                     <div class="col-lg-6 text-center text-lg-start px-lg-5">
-                        <h4>Your Title 3</h4>
-                        <p class="text-black-50 mb-0">Your text for the third image goes here.</p>
+                        <h4>Map 3: Areas of highest vulnerability in Flint, Michigan.</h4>
+                        <p class="text-black-50 mb-0"> This map was produced for the third and final Mastery Problem, which tasked us with analyzing 
+                        various datasets regarding Flint, Michigan to find out which areas are most vulnerable to water toxicity. The task involved a lot of similar 
+                        procedures to Map 2, but with more variables involved. Areas were considered under highest vulnerability if they 1) were within 0.3 miles of a river, 
+                        2) within 0.3 miles of a facility producing over 10,000 tons of toxic waste per year, and 3) within 0.3 miles of leaded service lines. This project was a 
+                        fun puzzle to solve using the tools I had learned over the course of the semester, but also a really interesting way to see the Flint water crisis from a new angle. 
+                        Viewed from afar, I've always wondered why it hasn't been solved yet and how it's so severe. Understanding the many overlapping variables causing this crisis 
+                        and how much needs to change puts it into perspective (although it still leaves me wondering how these problems have been allowed to persist this long). </p>
                     </div>
                 </div>
             </div>
@@ -204,68 +215,31 @@
         <!-- NOTE: The template's email "Signup" section was removed. Its form
              only works with a paid third-party service (SB Forms), so it
              would not do anything on your GitHub Pages site. -->
-
-        <!-- ========================= CONTACT =========================
-             Three cards (address, email, phone) plus social icons.
-             id="contact" is what the navbar "Contact" link jumps to.
-             Delete this whole section if you do not need it.
-             ============================================================== -->
-        <section class="contact-section bg-black" id="contact">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5">
-
-                    <!-- Card 1: Address. col-md-4 = three cards across, same as above. -->
-                    <div class="col-md-4 mb-3 mb-md-0">
-                        <div class="card py-4 h-100">
-                            <div class="card-body text-center">
-                                <!-- The icon (Font Awesome). Browse icons at fontawesome.com. -->
-                                <i class="fas fa-map-marked-alt text-primary mb-2"></i>
-                                <h4 class="text-uppercase m-0">Address</h4>
-                                <hr class="my-4 mx-auto" />
-                                <!-- TODO: CHANGE THIS. -->
-                                <div class="small text-black-50">4923 Market Street, Orlando FL</div>
-                            </div>
-                        </div>
+```html
+<!-- ========================= CONTACT ========================= -->
+<section class="contact-section bg-black py-5" id="contact">
+    <div class="container px-4 px-lg-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <div class="card py-4 h-100">
+                    <div class="card-body text-center">
+                        <i class="fas fa-envelope text-primary mb-3 fa-2x"></i>
+                        <h4 class="text-uppercase m-0">Get in Touch</h4>
+                        <hr class="my-4 mx-auto" />
+                        <p class="small text-black-50 mb-2">
+                            Feel free to reach out by email!
+                        </p>
+                        <a href="mailto:YOUR_EMAIL@example.com">
+                            jack.brownfield@temple.edu
+                        </a>
                     </div>
-
-                    <!-- Card 2: Email. -->
-                    <div class="col-md-4 mb-3 mb-md-0">
-                        <div class="card py-4 h-100">
-                            <div class="card-body text-center">
-                                <i class="fas fa-envelope text-primary mb-2"></i>
-                                <h4 class="text-uppercase m-0">Email</h4>
-                                <hr class="my-4 mx-auto" />
-                                <!-- TODO: CHANGE THIS. To make it clickable, use
-                                     href="mailto:you@example.com" instead of "#!". -->
-                                <div class="small text-black-50"><a href="#!">hello@yourdomain.com</a></div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 3: Phone. -->
-                    <div class="col-md-4 mb-3 mb-md-0">
-                        <div class="card py-4 h-100">
-                            <div class="card-body text-center">
-                                <i class="fas fa-mobile-alt text-primary mb-2"></i>
-                                <h4 class="text-uppercase m-0">Phone</h4>
-                                <hr class="my-4 mx-auto" />
-                                <!-- TODO: CHANGE THIS. -->
-                                <div class="small text-black-50">+1 (555) 902-8832</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Social media icons. Replace each href="#!" with your real profile URL. -->
-                <div class="social d-flex justify-content-center">
-                    <a class="mx-2" href="#!"><i class="fab fa-twitter"></i></a>
-                    <a class="mx-2" href="#!"><i class="fab fa-facebook-f"></i></a>
-                    <a class="mx-2" href="#!"><i class="fab fa-github"></i></a>
                 </div>
             </div>
-        </section>
-
-        <!-- ========================= FOOTER =========================
+        </div>
+    </div>
+</section>
+```
+           <!-- ========================= FOOTER =========================
              TODO: CHANGE THIS. Put your name and the year.
              &copy; is the copyright symbol. -->
         <footer class="footer bg-black small text-center text-white-50"><div class="container px-4 px-lg-5">Copyright &copy; Your Website 2023</div></footer>
