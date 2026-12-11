@@ -11228,17 +11228,17 @@ body {
 }
 
 .contact-divider {
-    border-color: #D4A373;
+    border-color: #ead3a6;
     opacity: 1;
 }
 
 #contact a {
-    color: #D4A373;
+    color: #ead3a6;
     text-decoration: none;
 }
 
 #contact a:hover {
-    color: #B5835A;
+    color: #ccb88e;
     text-decoration: underline;
 }
 
